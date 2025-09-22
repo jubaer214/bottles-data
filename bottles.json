@@ -1,0 +1,56 @@
+[
+  {
+    "id": 1,
+    "name": "AquaMax Steel Bottle",
+    "color": "Silver",
+    "isAvailable": true,
+    "capacity": "750ml",
+    "price": 12.99,
+    "image": "https://example.com/images/aquamax-steel.jpg"
+  },
+  {
+    "id": 2,
+    "name": "HydroCool Sports Bottle",
+    "color": "Blue",
+    "isAvailable": false,
+    "capacity": "1000ml",
+    "price": 15.49,
+    "image": "https://example.com/images/hydrocool-sports.jpg"
+  },
+  {
+    "id": 3,
+    "name": "EcoSip Glass Bottle",
+    "color": "Transparent",
+    "isAvailable": true,
+    "capacity": "500ml",
+    "price": 9.99,
+    "image": "https://example.com/images/ecosip-glass.jpg"
+  },
+  {
+    "id": 4,
+    "name": "ThermoGuard Insulated Bottle",
+    "color": "Black",
+    "isAvailable": true,
+    "capacity": "1200ml",
+    "price": 18.75,
+    "image": "https://example.com/images/thermoguard-insulated.jpg"
+  },
+  {
+    "id": 5,
+    "name": "PureDrop Plastic Bottle",
+    "color": "Green",
+    "isAvailable": false,
+    "capacity": "600ml",
+    "price": 5.99,
+    "image": "https://example.com/images/puredrop-plastic.jpg"
+  },
+  {
+    "id": 6,
+    "name": "CrystalWave Premium Bottle",
+    "color": "Red",
+    "isAvailable": true,
+    "capacity": "800ml",
+    "price": 14.25,
+    "image": "https://example.com/images/crystalwave-premium.jpg"
+  }
+]
